@@ -8,7 +8,15 @@ Se realizo la Entrevista Nº 1 con el dueño de la empresa BestNid Franco Ronche
 #### 26/03/2015 21:02pm 
 Se preparo la primera parte de la SRS y se finalizó la documentación de la entrevista; también se creo la organizacion y el repositorio de GitHub.
 
+
 ***
 
-#### 06/04/2015 21:00pm
+#### 06/04/2015 21:30pm 
 Se Agregó la documentacion de la Entrevista Nº1 con el Dueño de BestNid
+
+
+***
+
+#### 06/04/2015 22:00pm
+Se Agregó la documentacion del SRS.
+
