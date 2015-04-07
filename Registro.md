@@ -1,5 +1,5 @@
 
-#### 20/03/2015 21:02pm 
+#### 20/03/2015 11:00pm 
 Se realizo la Entrevista Nº 1 con el dueño de la empresa BestNid Franco Ronchetti
 
 
