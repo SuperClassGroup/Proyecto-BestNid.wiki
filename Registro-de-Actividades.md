@@ -20,3 +20,8 @@ Se Agregó la documentacion de la Entrevista Nº1 con el Dueño de BestNid
 #### 06/04/2015 22:00pm
 Se Agregó la documentacion del SRS.
 
+
+***
+
+#### 16/04/2015 18:28pm
+Se agregó la nueva versión mejorada de la especificación de requerimientos.
