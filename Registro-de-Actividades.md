@@ -31,3 +31,9 @@ Se agregó la nueva versión mejorada de la especificación de requerimientos.
 
 #### 23/04/2015 21:00pm
 Se agregó el diagrama de Entidad-Relación y las historias de usuario a Pivotal Tracker
+
+
+***
+
+#### 07/05/2015 21:00pm
+Se agregó la documentación del PGP.
